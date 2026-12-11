@@ -1,0 +1,131 @@
+[{
+  "_id": {
+    "$oid": "6a04d2a4b363dcc9b52d5b35"
+  },
+  "id_producto": 1,
+  "nombre": "Smart TV Samsung 55",
+  "categoria": "Televisores",
+  "especificaciones": {
+    "resolucion": "4K",
+    "panel": "OLED",
+    "frecuencia": "120Hz",
+    "smart_tv": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0513cdff7c42438f8b1bbb"
+  },
+  "id_producto": 2,
+  "nombre": "Smart TV LG 50",
+  "categoria": "Televisores",
+  "especificaciones": {
+    "resolucion": "UHD",
+    "smart_tv": true,
+    "hdmi": 3
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0513daff7c42438f8b1bbd"
+  },
+  "id_producto": 3,
+  "nombre": "Microondas Philips",
+  "categoria": "Electrodomésticos",
+  "especificaciones": {
+    "potencia": "800W",
+    "capacidad": "28L",
+    "digital": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0513edff7c42438f8b1bbf"
+  },
+  "id_producto": 4,
+  "nombre": "Tostadora Philips",
+  "categoria": "Electrodomésticos",
+  "especificaciones": {
+    "niveles": 6,
+    "bandeja_migas": true,
+    "potencia": "900W"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a0513fcff7c42438f8b1bc1"
+  },
+  "id_producto": 5,
+  "nombre": "Equipo Sony XBoom",
+  "categoria": "Audio",
+  "especificaciones": {
+    "bluetooth": true,
+    "potencia": "1200W",
+    "subwoofer": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6a051409ff7c42438f8b1bc3"
+  },
+  "id_producto": 6,
+  "nombre": "Heladera Whirlpool",
+  "categoria": "Electrodomésticos",
+  "especificaciones": {
+    "capacidad": "420L",
+    "freezer": true,
+    "eficiencia": "A+"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a051417ff7c42438f8b1bc5"
+  },
+  "id_producto": 7,
+  "nombre": "Ventilador Liliana",
+  "categoria": "Climatización",
+  "especificaciones": {
+    "velocidades": 3,
+    "diametro": 18,
+    "oscilante": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6a051423ff7c42438f8b1bc7"
+  },
+  "id_producto": 8,
+  "nombre": "Calefactor Peabody",
+  "categoria": "Climatización",
+  "especificaciones": {
+    "potencia": "2000W",
+    "tipo": "Cerámico",
+    "control_temperatura": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6a051433ff7c42438f8b1bc9"
+  },
+  "id_producto": 9,
+  "nombre": "Silla Oficina Pro",
+  "categoria": "Muebles",
+  "especificaciones": {
+    "material": "Cuero sintético",
+    "ergonomica": true,
+    "altura_regulable": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6a051440ff7c42438f8b1bcb"
+  },
+  "id_producto": 10,
+  "nombre": "Escritorio Modern",
+  "categoria": "Muebles",
+  "especificaciones": {
+    "material": "Madera",
+    "cajones": 2,
+    "ancho": "140cm"
+  }
+}]

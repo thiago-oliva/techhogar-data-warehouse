@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "6a0514baff7c42438f8b1bdb"
+  },
+  "id_resenia": 1,
+  "comentario": "Excelente ventilación para verano",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a0514c5ff7c42438f8b1bdd"
+  },
+  "id_resenia": 2,
+  "comentario": "Muy buena relación precio calidad",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a0514d1ff7c42438f8b1bdf"
+  },
+  "id_resenia": 3,
+  "comentario": "La imagen del televisor es excelente",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a0514ddff7c42438f8b1be1"
+  },
+  "id_resenia": 4,
+  "comentario": "El sonido tiene mucha potencia",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a0514eaff7c42438f8b1be3"
+  },
+  "id_resenia": 5,
+  "comentario": "Buen televisor aunque el menú es lento",
+  "sentimiento": "neutral"
+},
+{
+  "_id": {
+    "$oid": "6a0514f4ff7c42438f8b1be5"
+  },
+  "id_resenia": 6,
+  "comentario": "La silla es muy cómoda para trabajar",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a051501ff7c42438f8b1be7"
+  },
+  "id_resenia": 7,
+  "comentario": "El escritorio llegó en perfectas condiciones",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a05150dff7c42438f8b1be9"
+  },
+  "id_resenia": 8,
+  "comentario": "La heladera enfría muy rápido",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a05151bff7c42438f8b1beb"
+  },
+  "id_resenia": 9,
+  "comentario": "Calienta muy rápido y consume poco",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a051527ff7c42438f8b1bed"
+  },
+  "id_resenia": 10,
+  "comentario": "Muy útil para invierno",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a05153fff7c42438f8b1bef"
+  },
+  "id_resenia": 11,
+  "comentario": "Excelente rendimiento térmico",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a05155bff7c42438f8b1bf1"
+  },
+  "id_resenia": 12,
+  "comentario": "Muy buena potencia de calefacción",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a05156fff7c42438f8b1bf3"
+  },
+  "id_resenia": 13,
+  "comentario": "Buen producto aunque hace un poco de ruido",
+  "sentimiento": "neutral"
+},
+{
+  "_id": {
+    "$oid": "6a05157aff7c42438f8b1bf5"
+  },
+  "id_resenia": 14,
+  "comentario": "Excelente calefactor para ambientes grandes",
+  "sentimiento": "positivo"
+},
+{
+  "_id": {
+    "$oid": "6a051585ff7c42438f8b1bf7"
+  },
+  "id_resenia": 15,
+  "comentario": "La tostadora falló a los pocos días",
+  "sentimiento": "negativo"
+}]

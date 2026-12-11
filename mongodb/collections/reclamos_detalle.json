@@ -1,0 +1,85 @@
+[{
+  "_id": {
+    "$oid": "6a051466ff7c42438f8b1bcf"
+  },
+  "id_reclamo": 1,
+  "historial": [
+    {
+      "estado": "Abierto",
+      "fecha": "2026-01-14",
+      "comentario": "TV dañada"
+    },
+    {
+      "estado": "Resuelto",
+      "fecha": "2026-01-16",
+      "comentario": "Se reemplazó producto"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a051473ff7c42438f8b1bd1"
+  },
+  "id_reclamo": 2,
+  "historial": [
+    {
+      "estado": "Abierto",
+      "fecha": "2026-02-23",
+      "comentario": "Entrega demoró más de lo esperado"
+    },
+    {
+      "estado": "Resuelto",
+      "fecha": "2026-02-25",
+      "comentario": "Se compensó al cliente"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a051480ff7c42438f8b1bd3"
+  },
+  "id_reclamo": 3,
+  "historial": [
+    {
+      "estado": "Abierto",
+      "fecha": "2026-03-16",
+      "comentario": "Tostadora dejó de funcionar"
+    },
+    {
+      "estado": "En revisión",
+      "fecha": "2026-03-18",
+      "comentario": "Producto enviado a garantía"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a05148eff7c42438f8b1bd5"
+  },
+  "id_reclamo": 4,
+  "historial": [
+    {
+      "estado": "Abierto",
+      "fecha": "2026-04-18",
+      "comentario": "Demora en instalación"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a05149bff7c42438f8b1bd7"
+  },
+  "id_reclamo": 5,
+  "historial": [
+    {
+      "estado": "Abierto",
+      "fecha": "2026-06-06",
+      "comentario": "Calefactor no calienta correctamente"
+    },
+    {
+      "estado": "En revisión",
+      "fecha": "2026-06-07",
+      "comentario": "Servicio técnico asignado"
+    }
+  ]
+}]
